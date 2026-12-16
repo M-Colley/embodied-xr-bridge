@@ -1,0 +1,11 @@
+{
+  "name": "io.github.m-colley.embodied-xr-bridge",
+  "version": "0.1.0",
+  "displayName": "Embodied XR Bridge",
+  "description": "Bidirectional Unity XRI to MuJoCo layout sync, YawVR3 command formatting, and OpenXR reference-space motion compensation.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Mark Colley"
+  },
+  "license": "MIT"
+}
